@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* tiny defaults */
+:root { color-scheme: light; }
+html, body, #app { height: 100%; }
+
+/* Screenshot mode: optimized layout for clean captures */
+html.screenshot-mode body {
+  background: #f8fafc; /* slate-50 */
+}
+html.screenshot-mode .sticky {
+  position: static;
+}
